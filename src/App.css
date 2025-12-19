@@ -1,0 +1,438 @@
+.navbar {
+  background-color: #2c3e50;
+  z-index: 10;
+}
+
+footer {
+  background-color: #2c3e50;
+}
+
+h3,
+p,
+i {
+  color: white !important;
+}
+
+.icon-circle {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home {
+  background-color: #1abc9c;
+  height: 100vh;
+}
+
+.footer {
+  background-color: #1a252f;
+}
+
+img {
+  display: block;
+  width: 25%;
+}
+
+.lineone::before {
+  content: "";
+  position: absolute;
+  left: 50px;
+  top: 10px;
+  width: 600%;
+  height: 5px;
+  background-color: azure;
+}
+
+.linetwo::before {
+  content: "";
+  position: absolute;
+  right: 50px;
+  top: 10px;
+  width: 600%;
+  height: 5px;
+  background-color: azure;
+}
+
+.lineone-contact::before {
+  content: "";
+  position: absolute;
+  left: 50px;
+  top: 10px;
+  width: 600%;
+  height: 5px;
+  background-color: black;
+}
+
+.linetwo-contact::before {
+  content: "";
+  position: absolute;
+  right: 50px;
+  top: 10px;
+  width: 600%;
+  height: 5px;
+  background-color: black;
+}
+
+.about {
+  height: 100vh;
+  background-color: #1abc9c;
+}
+
+.nav-link.active {
+  background-color: #1abc9c;
+  border-radius: 10px;
+}
+
+.layer {
+  transition: all 0.4s ease;
+  background: #1abc9c;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.fa-plus {
+  font-size: 100px;
+}
+
+.layer:hover {
+  opacity: 1;
+}
+
+.container .popup {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  width: 100%;
+  height: 100%;
+  z-index: 100;
+
+  span {
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    font-size: 60px;
+    font-weight: bolder;
+    color: white;
+    cursor: pointer;
+    z-index: 101;
+  }
+
+  img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 5px white solid;
+    border-radius: 10px;
+    width: 50%;
+    object-fit: cover;
+  }
+}
+
+.nav-link {
+  width: fit-content;
+}
+
+footer {
+  h3 {
+    text-align: center;
+  }
+}
+
+/* =====================================================
+  Extra small devices (phones)
+===================================================== */
+@media (max-width: 575.98px) {
+  nav {
+    .navbar-brand {
+      font-size: 20px;
+    }
+  }
+
+  .home {
+    img {
+      width: 75%;
+    }
+
+    .book {
+      width: 5%;
+    }
+  }
+
+  footer {
+    h3 {
+      font-size: 26px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 12px;
+    }
+
+    .footer-main {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .icon-circle {
+      width: 16px;
+      height: 16px;
+      font-size: 16px;
+      padding: 15px;
+    }
+  }
+
+  .lineone::before , .linetwo::before {
+    width: 400%;
+  } 
+  .about p {
+    font-size: 14px;
+  }
+  .about_p {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* =====================================================
+  Small devices (landscape phones)
+===================================================== */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  nav {
+    .navbar-brand {
+      font-size: 40px;
+    }
+  }
+
+  .home {
+    img {
+      width: 75%;
+    }
+
+    .book {
+      width: 5%;
+    }
+  }
+
+  footer {
+    h3 {
+      font-size: 36px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .footer-main {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .icon-circle {
+      width: 22px;
+      height: 22px;
+      font-size: 22px;
+      padding: 20px;
+    }
+  }
+
+  .lineone::before , .linetwo::before {
+    width: 600%;
+  } 
+  .about p {
+    font-size: 20px;
+  }
+  .about_p {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* =====================================================
+  Medium devices (tablets)
+===================================================== */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  nav {
+    .navbar-brand {
+      font-size: 40px;
+    }
+  }
+
+  .home {
+    img {
+      width: 75%;
+    }
+
+    .book {
+      width: 5%;
+    }
+  }
+
+  footer {
+    h3 {
+      font-size: 36px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .footer-main {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .icon-circle {
+      width: 22px;
+      height: 22px;
+      font-size: 22px;
+      padding: 20px;
+    }
+  }
+
+  .lineone::before , .linetwo::before {
+    width: 600%;
+  } 
+  .about p {
+    font-size: 20px;
+  }
+  .about_p {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* =====================================================
+  Large devices (desktops)
+===================================================== */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  nav {
+    .navbar-brand {
+      font-size: 40px;
+    }
+  }
+
+  .home {
+    img {
+      width: 50%;
+    }
+
+    .book {
+      width: 20px;
+    }
+  }
+
+  footer {
+
+    h3 {
+      font-size: 30px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .footer-main {
+      justify-content: space-between;
+      align-items: start;
+      gap: 20px;
+      .flex-column {
+        width: 25%;
+      }
+    }
+
+    .icon-circle {
+      width: 22px;
+      height: 22px;
+      font-size: 22px;
+      padding: 20px;
+    }
+  }
+
+  .lineone::before , .linetwo::before {
+    width: 600%;
+  } 
+  .about p {
+    font-size: 20px;
+  }
+  .about_p {
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* =====================================================
+  Extra large devices (large desktops)
+===================================================== */
+@media (min-width: 1200px) {
+  nav {
+    .navbar-brand {
+      font-size: 40px;
+    }
+  }
+
+  .home {
+    img {
+      width: 20%;
+    }
+
+    .book {
+      width: 20px;
+    }
+  }
+
+  footer {
+
+    h3 {
+      font-size: 30px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .footer-main {
+      justify-content: space-between;
+      align-items: start;
+      gap: 20px;
+      .flex-column {
+        width: 25%;
+      }
+    }
+
+    .icon-circle {
+      width: 22px;
+      height: 22px;
+      font-size: 22px;
+      padding: 20px;
+    }
+  }
+
+  .lineone::before , .linetwo::before {
+    width: 600%;
+  } 
+  .about p {
+    font-size: 20px;
+  }
+  .about_p {
+    justify-content: center;
+    align-items: center;
+  }
+}
